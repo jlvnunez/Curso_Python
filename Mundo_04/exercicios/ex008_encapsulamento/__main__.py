@@ -10,10 +10,5 @@ def main():
     #c1._ContaBancaria__saldo=0 #ele deixa mexer adultos consentindo
     print(c1)
 
-
-
-
-
-
 if __name__== "__main__":
     main()
