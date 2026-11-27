@@ -1,4 +1,3 @@
-
 from rich import print
 class Termostato:
     def __init__(self):
@@ -12,7 +11,7 @@ class Termostato:
     @tempertura.setter
     def temperatura(self,valor):
         if valor % 0.5 != 0:
-            raise ValueError(f"Temperatura de [bold red]{valor} é Inválida!![/bold red]")
+            raise ValueError(f"Temperatura de [bold red on red]{valor} é Inválida!![/]")
         if valor < 16:
             self.__temperatura = 16
         elif valor >30:
