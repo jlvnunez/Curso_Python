@@ -41,5 +41,15 @@
             "Saldo inicial: R$ 3.000,00",
             " Depósito: + R$ 400,00"
         ]
+    },
+    "jose luis": {
+        "titular": "Jose Luis",
+        "pin": "1234",
+        "saldo": 1500.0,
+        "limite": 600.0,
+        "extrato": [
+            " Saldo inicial:  R$ 3.000,00",
+            "Saque: - R$ 1.500,00"
+        ]
     }
 }
